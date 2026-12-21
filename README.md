@@ -37,10 +37,6 @@ My background spans backend, frontend, and cross-platform mobile development. In
 
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karm1n&layout=compact&theme=radical&hide_border=true&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)
 
-## Contact
-
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/daniilpotolkov)
-
 ---
 
 *Open to interesting backend projects and new opportunities.*
