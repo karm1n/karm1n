@@ -33,10 +33,10 @@ My background spans backend, frontend, and cross-platform mobile development. In
 
 ## GitHub Stats
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=karm1n)](https://github.com/stats-organization/github-stats-extended)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=karm1n&theme=radical&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
 
 
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=karm1n&layout=compact&theme=radical&hide_border=true&langs_count=8)]([https://github.com/anuraghazra/github-readme-stats](https://github.com/stats-organization/github-stats-extended)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=karm1n&layout=compact&theme=radical&hide_border=true&langs_count=8)](https://github.com/stats-organization/github-stats-extended)
 
 ---
 
