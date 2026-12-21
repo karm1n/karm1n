@@ -1,25 +1,35 @@
 # Hi, I'm karm1n 👋
 
-Full-stack developer focused on **TypeScript**, **Vue/Nuxt** and **Laravel**.  
-Currently exploring **Rust**.
+Backend-focused developer with **5+ years of commercial experience** in software development.
 
-- 🔭 Currently working on full-stack applications with Nuxt + Laravel
-- 🌱 Learning Rust (Axum, CLI tools, systems programming)
-- 💻 Main stack: TypeScript · Vue 3 · Nuxt 3 · Laravel · Filament
-- ⚡ Also worked with: React · PHP · Python
+My background spans backend, frontend, and cross-platform mobile development. In recent years, I've focused primarily on **PHP and Laravel**, building server-side applications, designing APIs and databases, integrating external services, and maintaining server infrastructure.
+
+- 🔭 Currently focused on backend development with PHP and Laravel
+- 🏗️ Taking ownership of backend architecture, API design, and database structure
+- 🔌 Working with third-party integrations, authentication flows, and external services
+- ⚙️ Experienced in refactoring, testing, deployment, and production support
+- 🤝 Comfortable working independently, dealing with legacy systems, and coordinating with other developers
 
 ## Tech Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Backend & Frameworks**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Filament](https://img.shields.io/badge/Filament-FDAE4B?style=for-the-badge&logo=filament&logoColor=black)
+![Livewire](https://img.shields.io/badge/Livewire-FB70A9?style=for-the-badge&logo=livewire&logoColor=white)
+
+**Databases & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+**Frontend**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 ## GitHub Stats
 
@@ -30,8 +40,7 @@ Currently exploring **Rust**.
 ## Contact
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/daniilpotolkov)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:your_email@gmail.com)
 
 ---
 
-*Open to interesting projects and collaboration.*
+*Open to interesting backend projects and new opportunities.*
